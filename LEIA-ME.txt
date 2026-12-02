@@ -12,3 +12,10 @@ INSTALAÇÃO
 4. Testa Escuro e os restantes temas, no PC e no telemóvel.
 
 Não atualizar a aplicação oficial antes de validar os testes.
+
+
+TESTE FIREBASE / GOOGLE
+Esta versão acrescenta apenas o início de sessão Google. Ainda não sincroniza compras nem permite convites.
+No Firebase Authentication, autorizar valdemar23-create.github.io como domínio de autenticação.
+Manter regras Firestore atuais (negação total) até implementar o modelo de dados seguro.
+Publicar apenas no repositório PicaCompras-Teste.
