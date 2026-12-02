@@ -1,21 +1,16 @@
-PICACOMPRAS 1.2.1 — CORREÇÃO DE CONTRASTE (TESTE)
+PicaCompras Família — teste experimental 1.3
 
-- Corrige os cartões, textos, campos, botões e totais no tema Escuro.
-- Mantém os seis temas, o catálogo, o histórico e os totais mensais/anuais.
-- Mantém a chave de armazenamento picacompras_v1: não apaga dados locais.
-- Sincronização familiar ainda não incluída; exige serviço online e autenticação.
+1. Substitui os ficheiros da aplicação no repositório PicaCompras-Teste (NÃO na versão oficial).
+2. No Firebase > Firestore Database > Regras, substitui as regras atuais pelo conteúdo de FIRESTORE_REGRAS.txt e publica.
+3. Abre o site de testes e força a atualização com Ctrl+Shift+R.
+4. Inicia sessão Google, cria uma família e copia o código.
+5. Noutra conta Google, abre o mesmo site, inicia sessão e cola o código para entrar.
+6. Adiciona e marca produtos na lista familiar para verificar a sincronização.
 
-INSTALAÇÃO
-1. Faz uma cópia em Histórico > Segurança dos dados > Exportar cópia.
-2. Envia os ficheiros extraídos para o repositório PicaCompras-Teste, substituindo os anteriores.
-3. Aguarda a publicação verde em GitHub Actions e reabre a app.
-4. Testa Escuro e os restantes temas, no PC e no telemóvel.
-
-Não atualizar a aplicação oficial antes de validar os testes.
-
-
-TESTE FIREBASE / GOOGLE
-Esta versão acrescenta apenas o início de sessão Google. Ainda não sincroniza compras nem permite convites.
-No Firebase Authentication, autorizar valdemar23-create.github.io como domínio de autenticação.
-Manter regras Firestore atuais (negação total) até implementar o modelo de dados seguro.
-Publicar apenas no repositório PicaCompras-Teste.
+NOTAS:
+- A lista pessoal original e o histórico continuam locais e independentes.
+- A lista familiar é uma prova de conceito, ainda sem histórico, totais, finalização ou sincronização offline garantida.
+- A família não aparece automaticamente após mudar de dispositivo ou iniciar sessão; guarda o código de convite para reabrir a lista. A opção «Voltar à escolha de família» não remove o utilizador da família.
+- A partilha do código dá acesso de adesão; não partilhes publicamente. Esta versão ainda não tem revogação/rotação de códigos nem gestão de membros.
+- O plano Spark é gratuito dentro dos limites de utilização. A sincronização necessita de rede.
+- Mantém o repositório de testes separado do PicaCompras original.
