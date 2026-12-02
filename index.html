@@ -13,7 +13,7 @@ if('serviceWorker' in navigator && location.protocol==='https:'){window.addEvent
 </script><script type="module">
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
 import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
-const config={apiKey:'AIzaSyD4JmGm6WYOIsJ1FMo5VGC4g3DR2RDHKEQ',authDomain:'picacompras-familia.firebaseapp.com',projectId:'picacompras-familia',storageBucket:'picacompras-familia.firebasestorage.app',messagingSenderId:'295370098411',appId:'1:295370098411:web:310f04a1490867183560ae'};
+const config={apiKey:'AIzaSyD4JmGm6WY0IsJ1FMo5VGC4g3DR2RDHKEQ',authDomain:'picacompras-familia.firebaseapp.com',projectId:'picacompras-familia',storageBucket:'picacompras-familia.firebasestorage.app',messagingSenderId:'295370098411',appId:'1:295370098411:web:310f04a1490867183560ae'};
 const status=document.getElementById('familyStatus'),login=document.getElementById('googleLogin'),logout=document.getElementById('googleLogout');
 try {
  const auth=getAuth(initializeApp(config));const provider=new GoogleAuthProvider();
