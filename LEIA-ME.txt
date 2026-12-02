@@ -1,17 +1,14 @@
-PICACOMPRAS 1.2 — VERSÃO DE TESTE
+PICACOMPRAS 1.2.1 — CORREÇÃO DE CONTRASTE (TESTE)
 
-Novidades desta versão:
-- Personalização individual de cores (6 temas, guardados neste dispositivo).
-- Resumo anual de despesas, com totais por mês e total do ano.
-- Mantém o resumo mensal, catálogo, histórico e backup/restauro da versão 1.1.
+- Corrige os cartões, textos, campos, botões e totais no tema Escuro.
+- Mantém os seis temas, o catálogo, o histórico e os totais mensais/anuais.
+- Mantém a chave de armazenamento picacompras_v1: não apaga dados locais.
+- Sincronização familiar ainda não incluída; exige serviço online e autenticação.
 
-IMPORTANTE: A sincronização de listas familiares em tempo real AINDA NÃO está incluída. Precisa de um serviço online, controlo de acessos e testes de sincronização/offline. Não colocar dados familiares num servidor sem essas proteções.
+INSTALAÇÃO
+1. Faz uma cópia em Histórico > Segurança dos dados > Exportar cópia.
+2. Envia os ficheiros extraídos para o repositório PicaCompras-Teste, substituindo os anteriores.
+3. Aguarda a publicação verde em GitHub Actions e reabre a app.
+4. Testa Escuro e os restantes temas, no PC e no telemóvel.
 
-INSTALAÇÃO / ATUALIZAÇÃO
-1. Antes de tudo, abrir a versão atual em cada dispositivo e fazer Histórico > Segurança dos dados > Exportar cópia.
-2. Substituir no mesmo alojamento HTTPS todos os ficheiros desta pasta (por exemplo, no mesmo repositório GitHub Pages).
-3. Reabrir a aplicação com Internet. Se ainda mostrar a versão anterior, fechar e reabrir após atualização do service worker.
-4. A atualização no mesmo endereço/origem deverá manter os dados locais. Se mudar o endereço ou os dados não aparecerem, restaurar a cópia JSON.
-5. Testar no Motorola e no PC antes de distribuir aos outros utilizadores.
-
-Os dados de compras permanecem guardados localmente. A preferência de cor é local a cada dispositivo.
+Não atualizar a aplicação oficial antes de validar os testes.
