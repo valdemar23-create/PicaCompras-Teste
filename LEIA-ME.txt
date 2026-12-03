@@ -1,14 +1,8 @@
-PICACOMPRAS-FAMÍLIA 1.4 — VERSÃO CANDIDATA PARA TESTES
+PicaCompras-Família 1.5 — teste de bloqueio de membros
 
-1. Faça uma cópia de segurança da sua lista pessoal no PicaCompras antes de substituir ficheiros.
-2. No GitHub, atualize apenas o repositório PicaCompras-Teste com index.html, sw.js, manifest.webmanifest e os ícones. NÃO carregue FIRESTORE_REGRAS.txt para o GitHub.
-3. No Firebase > Firestore Database > Regras, substitua as regras antigas pelo conteúdo integral de FIRESTORE_REGRAS.txt e publique. Verifique a publicação. NÃO use regras abertas.
-4. Recarregue PicaCompras-Teste com Ctrl+Shift+R; em PWA instalada pode ser preciso fechar e reabrir após atualização.
-5. Teste com duas contas Google: entrar, adicionar produtos, marcar como comprados, finalizar com data e montante, consultar histórico mensal/anual, corrigir um valor e verificar que aparece na outra conta.
-6. Teste desativar convites e impedir entrada de nova conta; reativar, aderir e depois remover membro. Confirme que a conta removida perde acesso.
-7. O responsável não pode abandonar a família nesta versão. O código de convite é um segredo longo; partilhe apenas com pessoas de confiança. Se for divulgado indevidamente, desative novos convites. Esta versão ainda não permite gerar outro código para uma família existente.
-8. A lista familiar precisa de internet; o modo offline mantém-se na lista pessoal. A autenticação inicial Google também requer ligação.
-9. No Firebase Spark, existem limites de leituras, escritas e armazenamento. Monitorize utilização antes de distribuir amplamente.
-10. Não publique a versão definitiva antes de testar as regras com duas contas e uma terceira conta não autorizada.
+1. No GitHub PicaCompras-Teste, substituir index.html e sw.js (e os restantes ficheiros se necessário).
+2. No Firebase Firestore > Regras, substituir pelo conteúdo de FIRESTORE_REGRAS.txt e PUBLICAR.
+3. Testar com duas contas Google: remover membro, verificar perda de acesso, tentar reentrar (deve falhar), autorizar regresso no painel do responsável, tentar reentrar (deve funcionar).
+4. Não distribuir até validar os testes.
 
-NOTA: Este ZIP foi gerado e passou numa verificação de sintaxe JavaScript. Não foi possível executar testes reais de integração no Firebase a partir deste ambiente. A publicação das regras é indispensável para as novas funcionalidades.
+Nota: famílias existentes sem campo blocked continuam compatíveis pelas regras; na primeira remoção o campo blocked será criado. O responsável vê identificadores abreviados dos membros. Nomes Google ficam para melhoria posterior.
